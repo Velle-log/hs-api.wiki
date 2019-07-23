@@ -1,10 +1,17 @@
+## Local API Instructions:  
+Declare following two environment variables before running the API:  
+```
+HS_GOOGLE_OAUTH2_KEY='google-oauth2_key'
+HS_GOOGLE_OAUTH2_SECRET='google-oauth2_secret'
+```
+
 ## Instructions to Login/Signup a user with google-oauth2:
 **Request:**  
 Send a **POST** request to endpoint **http://api.something.fk/auth/convert-token/** with following body:  
 ```
 {
-    "grant_type": "convert_token",
-    "client_id": "client id of the application (created in admin panel)",
+    "grantType": "convert_token",
+    "clientId": "client id of the application (created in admin panel)",
     "backend": "google-oauth2",
     "token": "token returned by authorization server"
 }
@@ -12,11 +19,11 @@ Send a **POST** request to endpoint **http://api.something.fk/auth/convert-token
 **Response:**  
 ```
 {
-    "access_token": "access token of the api",
-    "expires_in": 36000,
-    "token_type": "Bearer",
+    "accessToken": "access token of the api",
+    "expiresIn": 36000,
+    "tokenType": "Bearer",
     "scope": "read write",
-    "refresh_token": "refresh token of the api"
+    "refreshToken": "refresh token of the api"
 }
 ```  
 **Further requests:** All the requests that require authorization must include following **header** (without quotes) -  
@@ -29,7 +36,7 @@ Authorization: "Bearer access_token"
 Send a **POST** request to endpoint **http://api.something.fk/auth/revoke-token/** with following body:
 ```
 {
-  "client_id":"client id of the application (created in admin panel)",
+  "clientId":"client id of the application (created in admin panel)",
   "token":"access_token"
 }
 ```  
