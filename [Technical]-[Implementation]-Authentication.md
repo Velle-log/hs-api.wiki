@@ -1,10 +1,15 @@
 ## Local API Instructions:  
-Declare following two environment variables before running the API:  
+Declare following two environment variables to enable **_google-oauth2_** before running the API:  
 ```
 HS_GOOGLE_OAUTH2_KEY='google-oauth2_key'
 HS_GOOGLE_OAUTH2_SECRET='google-oauth2_secret'
 ```
 
+Declare following two environment variables to enable **_facebook oauth2_** before running the API:  
+```
+HS_FB_OAUTH2_KEY='fb-app-id'
+HS_FB_OAUTH2_SECRET='fb-app-secret'
+```  
 ## Instructions to Login/Signup a user with google-oauth2:
 **Request:**  
 Send a **POST** request to endpoint **http://api.something.fk/auth/convert-token/** with following body:  
@@ -12,7 +17,7 @@ Send a **POST** request to endpoint **http://api.something.fk/auth/convert-token
 {
     "grantType": "convert_token",
     "clientId": "client id of the application (created in admin panel)",
-    "backend": "google-oauth2",
+    "backend": "google-oauth2" for google or "facebook" for facebook,
     "token": "token returned by authorization server"
 }
 ```  
