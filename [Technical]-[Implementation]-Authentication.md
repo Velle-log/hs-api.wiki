@@ -35,6 +35,48 @@ Send a **POST** request to endpoint **http://api.something.fk/auth/convert-token
 ```
 Authorization: "Bearer access_token"
 ```  
+
+## Instructions to login using username/password based authentication:
+**Request**:
+Send a **POST** request to the endpoint `https://api.something.fk/auth/token/` with following body:
+```
+{
+    grant_type: "password",
+    username: "<username>",
+    password: "<password>",
+    clientId: "<clientId>"
+}
+```
+**Response**:
+```
+{
+    "accessToken": "access token of the api",
+    "expiresIn": 36000,
+    "tokenType": "Bearer",
+    "scope": "read write",
+    "refreshToken": "refresh token of the api"
+}
+```
+
+Similarly, token can be refreshed using the same endpoint above with the following request body:  
+**Request**:
+```
+{
+    "token": "<refresh_token>",
+    "grant_type": "refresh_token",
+    "clientId": "<clientId>"
+}
+```
+**Response**:
+```
+{
+    "accessToken": "access token of the api",
+    "expiresIn": 36000,
+    "tokenType": "Bearer",
+    "scope": "read write",
+    "refreshToken": "refresh token of the api"
+}
+```
 --------------------------------------------------------------------------------------------------------------  
 ## Instructions to revoke the tokens (Log a user out):  
 **Request:**  
