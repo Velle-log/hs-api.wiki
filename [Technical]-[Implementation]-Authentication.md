@@ -10,6 +10,11 @@ Declare following two environment variables to enable **_facebook oauth2_** befo
 HS_FB_OAUTH2_KEY='fb-app-id'
 HS_FB_OAUTH2_SECRET='fb-app-secret'
 ```  
+Declare following two environment variables to enable **_facebook oauth2_** before running the API:  
+```
+HS_GITHUB_OAUTH2_KEY='github-client-key'
+HS_GITHUB_OAUTH2_SECRET='github-client-secret'
+```  
 ## Instructions to Login/Signup a user with google-oauth2:
 **Request:**  
 Send a **POST** request to endpoint **http://api.something.fk/auth/convert-token/** with following body:  
