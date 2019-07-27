@@ -10,7 +10,7 @@ Declare following two environment variables to enable **_facebook oauth2_** befo
 HS_FB_OAUTH2_KEY='fb-app-id'
 HS_FB_OAUTH2_SECRET='fb-app-secret'
 ```  
-Declare following two environment variables to enable **_facebook oauth2_** before running the API:  
+Declare following two environment variables to enable **_GitHub oauth2_** before running the API:  
 ```
 HS_GITHUB_OAUTH2_KEY='github-client-key'
 HS_GITHUB_OAUTH2_SECRET='github-client-secret'
@@ -22,7 +22,7 @@ Send a **POST** request to endpoint **http://api.something.fk/auth/convert-token
 {
     "grantType": "convert_token",
     "clientId": "client id of the application (created in admin panel)",
-    "backend": "google-oauth2" for google or "facebook" for facebook,
+    "backend": "google-oauth2" for Google or "facebook" for Facebook or "github" for GitHub,
     "token": "token returned by authorization server"
 }
 ```  
