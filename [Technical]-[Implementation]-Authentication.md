@@ -14,7 +14,13 @@ Declare following two environment variables to enable **_GitHub oauth2_** before
 ```
 HS_GITHUB_OAUTH2_KEY='github-client-key'
 HS_GITHUB_OAUTH2_SECRET='github-client-secret'
-```  
+```
+
+## Apps OAuth Flow
+**GitHub**:  
+[Flow Docs](https://developer.github.com/apps/building-oauth-apps/authorizing-oauth-apps/#non-web-application-flow)  
+[Generate Dev Token](https://github.com/settings/tokens)  
+
 ## Instructions to Login/Signup a user with google-oauth2:
 **Request:**  
 Send a **POST** request to endpoint **http://api.something.fk/auth/convert-token/** with following body:  
