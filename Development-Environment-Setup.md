@@ -2,6 +2,7 @@
   * Clone the repository `$ git clone https://github.com/Velle-log/hs-api`
 ## Installation
   * Install **python-3.7** from [here](https://www.python.org/downloads/)
+  * Install **rabbitmq-server**: `$ sudo apt install rabbitmq-server` and make sure it is running.
   * Install **pip3** if not already installed `$ sudo apt install python3-pip`
   * Install **Pipenv** for dependency management `$ pip3 install pipenv`
   * Install dependencies by going inside **hs-api** and `$ pipenv install`  
@@ -15,6 +16,7 @@
   * Initialize the database file in local by running `$ pipenv run ./manage.py migrate`
   * Create a superuser `$ pipenv run ./manage.py createsuperuser`
   * Export environment variables as provided in this [wiki](https://github.com/Velle-log/hs-api/wiki/%5BTechnical%5D-%5BImplementation%5D-Authentication)  
+  * Run `celery`: `pipenv run celery -A api worker --loglevel=info`
   * Run the server `$ pipenv run ./manage.py runserver`
   * Now open browser and go to `http://localhost:8000/admin/`
   * Login and create an **Application**
