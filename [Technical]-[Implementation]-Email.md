@@ -1,0 +1,22 @@
+## Local API Instructions:
+
+Declare following two environment variables providing the email host and it's password
+```
+EMAIL_HOST_USER='<host_email>'
+EMAIL_HOST_PASSWORD='<host_password>'
+```
+
+## Instructions to Send Mails
+
+```
+from globals.utils.email import send_async_mail
+
+
+class YourView(APIView):
+    def post(self, request, *args, **kwargs):
+        # ...
+        
+        status = send_async_mail(subject, message, recipients)
+
+        # ...
+```
