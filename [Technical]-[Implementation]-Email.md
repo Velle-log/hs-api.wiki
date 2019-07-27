@@ -5,6 +5,9 @@ Declare following two environment variables providing the email host and it's pa
 EMAIL_HOST_USER='<host_email>'
 EMAIL_HOST_PASSWORD='<host_password>'
 ```
+## Pre-requisite for local-development  
+While using your own account for sending test emails.
+* Go to your google account settings and enable `Less Secure App Access`.
 
 ## Instructions to Send Mails
 
