@@ -98,4 +98,16 @@ Send a **POST** request to endpoint **http://api.something.fk/auth/revoke-token/
   "token":"<access_token>"
 }
 ```  
+
+## Getting current logged in user:
+**Request:** Just sent a get request with token in `Authorization` header.  
+**Response:**
+```
+{
+  "username": "<username>",
+  "email": "<email>",
+  "firstName": "<first name>",
+  "lastName": "<last name>"
+}
+```
 **Note:** Don't forget to include **Authorization** header in this request.
