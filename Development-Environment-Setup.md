@@ -21,15 +21,5 @@
   * Now open browser and go to `http://localhost:8000/admin/`
   * Login and create an **Application**
   * Change **Application's** `client_type` to **public** and leave other fields as they are.
-  * Run the following commands to setup the log directory (Windows users should skip this step)
-```
-mkdir /var/log/hs-api
-touch /var/log/hs-api/debug.log
-chown -R <user>:<user> /var/log/hs-api
-```
-  * For Windows users:
-```
-Update setting variable `DEBUG_FILE_NAME` to a user-accessible file path.
-```
 
 ### Now you are running the dev server. Refer to this [wiki](https://github.com/Velle-log/hs-api/wiki/Git-Workflow) for git workflow conventions to follow while contributing.
