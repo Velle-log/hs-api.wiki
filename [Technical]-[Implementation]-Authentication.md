@@ -74,7 +74,7 @@ Similarly, token can be refreshed using the same endpoint above with the followi
 ```
 {
     "token": "<refresh_token>",
-    "grant_type": "refresh_token",
+    "grantType": "refresh_token",
     "clientId": "<clientId>"
 }
 ```
