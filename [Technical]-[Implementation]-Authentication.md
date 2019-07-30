@@ -52,7 +52,7 @@ Authorization: "Bearer <access_token>"
 Send a **POST** request to the endpoint `https://api.something.fk/auth/token/` with following body:
 ```
 {
-    grant_type: "password",
+    grantType: "password",
     username: "<username>",
     password: "<password>",
     clientId: "<clientId>"
