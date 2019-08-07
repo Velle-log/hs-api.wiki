@@ -12,7 +12,7 @@ While using your own account for sending test emails.
 ## Instructions to Send Mails
 
 ```
-from globals.utils.email import send_async_mail
+from globals.utils.email import send_mail
 
 
 class YourView(APIView):
