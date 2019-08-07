@@ -19,7 +19,7 @@ class YourView(APIView):
     def post(self, request, *args, **kwargs):
         # ...
         
-        status = send_async_mail(subject, message, recipients)
+        status = send_mail(subject, message, recipients)
 
         # ...
 ```
