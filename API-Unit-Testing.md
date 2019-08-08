@@ -7,10 +7,10 @@
 
 ```
 # run tests
->>> ./run_tests.sh
+>>> docker exec -it api pipenv run ./manage.py run_tests
 
 # check coverage
->>> ./run_test_coverage.sh
+>>> docker exec -it api pipenv run ./manage.py run_coverage
 ```
 
 **Note**: Please refer to [this](https://www.django-rest-framework.org/api-guide/testing/) for more details on how to unit test Django REST APIs.
