@@ -38,7 +38,7 @@ Hit a POST request at endpoint `/user/exists/` with following data:
   "detail": "Request was throttled. Expected available in 85730 seconds."
 }
 ```
-### To set the password and to send the OTP is password is good
+### To set the password and to send the OTP if password is good
 Hit a POST request at endpoint **/user/sign-up/** with following data:
 ```
 {
