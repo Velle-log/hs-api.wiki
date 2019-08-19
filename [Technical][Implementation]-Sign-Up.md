@@ -24,7 +24,7 @@ Hit a POST request at endpoint `/user/exists/` with following data:
   "exists": true
 }
 ```
-**If user doesn't exists, response 404:
+**If user doesn't exist**, response 404:
 ```
 {
   "detail": "No User Found"
