@@ -1,24 +1,20 @@
 ## Set Up
-  * Copy env variable defaults to `.env.sh` with the updated build environment values. Default structure and variables are available in `.env.defaults.sh`.
+- Copy env variable defaults to `.env.sh` with the updated build environment values. Default structure and variables are available in `.env.defaults.sh`.
 `$ cp .env.default .env`
 
-  * Install **docker** following these [instructions for Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/#prerequisites). Windows & Mac users install [Docker Desktop](https://www.docker.com/products/docker-desktop).
+- Install **docker** following these [instructions for Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/#prerequisites). Windows & Mac users install [Docker Desktop](https://www.docker.com/products/docker-desktop).
 
-  * Ubuntu users will have to [install docker-compose](https://docs.docker.com/compose/install/) tool separately.
+- If docker is not running then start the docker service by
 
-  * If docker is not running then start the docker service by
+     **Linux:**
+     `service docker start`
 
-**Linux:**
+     **Windows:**
+     Just start the docker application.
 
-`service docker start`
+- If docker is not running then start the docker service by
 
-**Windows:**
-
-Just start the docker application.
-
-  * If docker is not running then start the docker service by
-
-`pipenv install`
+     `pipenv install`
 
 **NOTE:** This step requires you to have `pipenv` installed along with `python3.7`. To install `pipenv` use `pip install pipenv`
 
